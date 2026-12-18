@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --linen: #faf7f0;
+  --sand: #ede5d6;
+  --stone-line: #dfd5c4;
+  --pine: #1e3127;
+  --olive: #3f5d47;
+  --espresso: #262019;
+  --clay: #6e6256;
+  --brass: #b08d57;
+}
+
+@theme inline {
+  --color-linen: var(--linen);
+  --color-sand: var(--sand);
+  --color-stone-line: var(--stone-line);
+  --color-pine: var(--pine);
+  --color-olive: var(--olive);
+  --color-espresso: var(--espresso);
+  --color-clay: var(--clay);
+  --color-brass: var(--brass);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--linen);
+  color: var(--espresso);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--linen);
+  color: var(--espresso);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--pine);
+  color: var(--linen);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
