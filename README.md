@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SOLSTICE — Luxury Coastal Sanctuary & Thermal Retreat
 
-## Getting Started
+> **Storyline:** *"Discover a world beyond the ordinary."*  
+> Biophilic Mediterranean hospitality flagship built around warm ecru linen, deep cypress green panels, atmospheric daylight transitions, a 3D GLSL water courtyard study, and concierge reservations.
 
-First, run the development server:
+## Key Experiences
+
+- **Atmospheric Opening Transitions (`SolsticeOpeningSection`):** Preloaded zero-flash mood crossfading across four solar hours (`Dawn Mist`, `Olive Cloister`, `Golden Cove`, `Lantern Dusk`) paired with `Cormorant Garamond` editorial serif storytelling.
+- **Interactive 3D Caustic Courtyard & Location Explorer (`SanctuaryExploreSection`, `SolsticeWaterScene`):** Custom GLSL caustic pool shader beneath travertine colonnades responding live to solar-altitude sliders, `360° Orbit` inspection, and an interactive coastal estate contour map (`SolsticeWaterFallback`).
+- **Suites, Rituals & Reservation Journey (`/suites`, `/experiences`, `/reserve`):** Filterable coastal villas (`Cliff Villa IV`, `Cloister Garden Suite`, `Cypress Pavilion`, `The Sanctuary Residence`), add-on thermal/culinary rituals synced via `ReservationContext`, and instant digital folio confirmation (`SLS-...`).
+
+## Tech Stack
+
+- Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS
+- Three.js · React Three Fiber · Drei · Custom GLSL Water Shader
+- GSAP · Motion · Lenis Smooth Scroll · Lucide Icons
+
+## Local Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Opens http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*Portfolio concept project — sanctuary estate zones, suites, and itineraries are original conceptual hospitality designs.*
